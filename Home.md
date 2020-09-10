@@ -1,3 +1,5 @@
+Source Idea : https://github.com/jupyter/jupyter/wiki
+
 Welcome to the tutorial wiki for data science!
 
 You will find awesome materials for learning :
