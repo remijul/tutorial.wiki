@@ -36,8 +36,8 @@ Beginners, intermediate and experts may find fruitful materials for their day-to
 
 
 ### B. Data science workflow
-1. ccc
-2. ccc
+1. Collecting data
+2. 
 
 
 ### C. Use cases
